@@ -38,6 +38,11 @@ permalink: /research/
   
 **5. Water Conflict, Environmental Mobilization, and Electoral Backlash in Spain** with [Magdalena Larreboure](https://mlarreboure.com/) and [Alba Huidobro](https://www.albahuidobro.com/).
   <br>
+  
+**6. Teaching Climate, Changing Minds? The Impact of a School-Based Intervention in Brazil** with [Alyssa Heinze](https://alyssaheinze.github.io/) and [Guilherme Fasolin](https://as.vanderbilt.edu/political-science/bio/guilherme-fasolin/).
+  <br>
+
+
 
 
   
